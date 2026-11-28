@@ -340,16 +340,6 @@ Para uso productivo se deberían contemplar:
 
 Este proyecto está licenciado bajo la [Licencia MIT](LICENSE).
 
-## 👨‍💻 Autor
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Firewall Administrator | Network Automation | NetDevOps | Linux | Infrastructure Automation
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
 > Conecta las herramientas. Entiende la red. Automatiza con contexto.
 
 
