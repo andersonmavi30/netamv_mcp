@@ -340,16 +340,6 @@ Production usage should include:
 
 This project is licensed under the [MIT License](LICENSE).
 
-## 👨‍💻 Author
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Firewall Administrator | Network Automation | NetDevOps | Linux | Infrastructure Automation
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
 > Connect the tools. Understand the network. Automate with context.
 
 
