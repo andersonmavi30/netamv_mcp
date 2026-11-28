@@ -351,3 +351,17 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Conecta las herramientas. Entiende la red. Automatiza con contexto.
+
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Servidor MCP orientado a operaciones de red multivendor controladas y flujos NetDevOps asistidos por IA.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
